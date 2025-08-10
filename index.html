@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Al-Qur'an online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+    <header>
+      <h1>GmS Al-Qur'an</h1>
+      <div class="controls">
+        <input id="searchInput" class="search" placeholder="Cari surah, ayat, atau isi surat..." />
+        <select id="editionSelect" class="search" title="Pilih edisi/terjemahan">
+             <option value="quran-uthmani">Arab</option>
+          <option value="en.asad">Inggris</option>
+          <option value="id.indonesian">Indonesia</option>
+        </select>
+        <button id="refreshBtn" class="small btn-ghost">Refresh</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="card">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+          <strong>Daftar Surah</strong>
+          <div class="surah-meta">API: <span id="apiBase">api.alquran.cloud</span></div>
+        </div>
+        <div id="surahList" class="surah-list">
+         <!-- isi surah list -->
+
+
+
+
+        </div>
+        <div class="footer">copyright 2025 Gimas Nur Alamsah.</div>
+      </aside>
+
+      <main class="card">
+        <div class="controls-bar">
+          <div>
+            <strong id="currentTitle">Pilih Surah</strong>
+            <div id="currentMeta" class="surah-meta">-</div>
+          </div>
+          <div style="margin:auto;display:flex;gap:8px">
+            <button id="playSurah" class="small">Play Surah</button>
+            <button id="pause" class="small btn-ghost">Pause</button>
+            <button id="bookmark" class="small btn-ghost">Bookmark</button>
+          </div>
+        </div>
+
+        <div id="viewer" class="viewer">
+          
+          
+          tidak ada surah.
+
+
+
+
+
+
+
+        </div>
+        <audio id="audioPlayer" controls style="width:100%;margin-top:12px"></audio>
+      </main>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
